@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="cs">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Focus Photos</title>
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+      body { background: #070708; color: #fff; font-family: 'Space Grotesk', sans-serif; }
+      .photos-shell { width:min(1100px,96%); margin:40px auto; }
+      h1{ font-size:2.6rem; margin:0 0 18px }
+      .grid{ display:grid; grid-template-columns: repeat(3,1fr); gap:18px }
+      .photo-card{ background:rgba(255,255,255,0.03); padding:12px; border-radius:14px; display:flex; flex-direction:column; align-items:center }
+      .placeholder{ width:100%; height:220px; border-radius:8px; background: linear-gradient(135deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); border: 1px dashed rgba(255,255,255,0.06); display:flex; align-items:center; justify-content:center; color:rgba(255,255,255,0.18); font-weight:600 }
+      .photo-caption{ margin-top:10px; color:rgba(255,255,255,0.8); font-size:0.95rem }
+      @media(max-width:900px){ .grid{ grid-template-columns: repeat(2,1fr) } }
+      @media(max-width:520px){ .grid{ grid-template-columns: 1fr } }
+    </style>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="index.html" aria-label="Focus Energy domů">
+          <span class="brand-mark">
+            <img src="fotky/FOCUS%20-%20ENERGY/Focus%20-%20Logo.png" alt="Focus logo" />
+          </span>
+          <span class="brand-text">Focus</span>
+        </a>
+        <nav class="nav">
+          <a href="index.html#benefits">Benefity</a>
+          <a href="index.html#formula">Formule</a>
+          <a href="index.html#taste">Chuť</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="section-heading" style="margin:22px 0 14px;">
+          <p class="eyebrow">Fotografie</p>
+          <h2>Asset gallery — designová ukázka</h2>
+        </section>
+
+        <section>
+          <div class="grid">
+            <figure class="can-card">
+              <div class="placeholder" style="height:240px; display:flex; align-items:center; justify-content:center; color:rgba(255,255,255,0.14); font-weight:700">Front</div>
+              <figcaption>Front (placeholder)</figcaption>
+            </figure>
+
+            <figure class="can-card">
+              <div class="placeholder" style="height:240px; display:flex; align-items:center; justify-content:center; color:rgba(255,255,255,0.14); font-weight:700">Back</div>
+              <figcaption>Back (placeholder)</figcaption>
+            </figure>
+
+            <figure class="can-card">
+              <div class="placeholder" style="height:240px; display:flex; align-items:center; justify-content:center; color:rgba(255,255,255,0.14); font-weight:700">Side</div>
+              <figcaption>Side (placeholder)</figcaption>
+            </figure>
+
+            <figure class="can-card">
+              <div class="placeholder" style="height:240px; display:flex; align-items:center; justify-content:center; color:rgba(255,255,255,0.14); font-weight:700">Full</div>
+              <figcaption>Full (placeholder)</figcaption>
+            </figure>
+
+            <figure class="can-card">
+              <div class="placeholder" style="height:240px; display:flex; align-items:center; justify-content:center; color:rgba(255,255,255,0.14); font-weight:700">Logo</div>
+              <figcaption>Logo (placeholder)</figcaption>
+            </figure>
+          </div>
+
+          <div style="margin-top:28px; display:flex; justify-content:flex-end">
+            <a class="secondary-link" href="index.html">Zpět na hlavní stránku</a>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

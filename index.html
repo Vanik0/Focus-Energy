@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="cs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Focus Energy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="#home" aria-label="Focus Energy domů">
+          <span class="brand-mark">
+            <img
+              src="fotky/FOCUS%20-%20ENERGY/Focus%20-%20Logo.png"
+              alt="Focus logo"
+            />
+          </span>
+          <span class="brand-text">Focus</span>
+        </a>
+        <nav class="nav">
+          <a href="#benefits">Benefity</a>
+          <a href="#formula">Formule</a>
+          <a href="#taste">Chuť</a>
+        </nav>
+      </header>
+
+      <main id="home">
+        <section class="hero">
+          <div class="hero-copy">
+            <p class="eyebrow">Grapefruit edition</p>
+            <h1>Černý design. Ostrý grapefruit. Focus.</h1>
+            <p class="lead">
+              Focus je stavěný kolem výrazné černé plechovky, fialového detailu a čisté
+              grapefruitové energie pro práci, školu i trénink.
+            </p>
+            <div class="hero-actions">
+              <button class="primary-btn" type="button" data-focus-action aria-pressed="false">
+                <span class="btn-visual" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z" fill="currentColor"/>
+                  </svg>
+                </span>
+                <span class="btn-label">Aktivace Focus</span>
+              </button>
+              <a class="secondary-link" href="#formula">Zobrazit složení</a>
+            </div>
+
+            <div class="stats" aria-label="Klíčové parametry Focus">
+              <article>
+                <strong data-counter="24">24</strong>
+                <span>mg / 100 ml</span>
+              </article>
+              <article>
+                <strong data-counter="500">500</strong>
+                <span>ml objem</span>
+              </article>
+              <article>
+                <strong data-counter="3">3</strong>
+                <span>vitamíny B</span>
+              </article>
+            </div>
+          </div>
+
+          <div class="hero-visual" aria-hidden="true">
+            <div class="can-stage">
+              <div class="halo"></div>
+              <div class="can-gallery">
+                <figure class="can-card can-card--front">
+                  <img
+                    class="can-image can-image--front"
+                    src="fotky/FOCUS%20-%20ENERGY/Focus%20-%20Plech front.png"
+                    alt="Přední strana plechovky Focus"
+                  />
+                  <figcaption>Front</figcaption>
+                </figure>
+                <figure class="can-card can-card--back">
+                  <img
+                    class="can-image can-image--back"
+                    src="fotky/FOCUS%20-%20ENERGY/Focus%20-%20Plech back.png"
+                    alt="Zadní strana plechovky Focus"
+                  />
+                  <figcaption>Back</figcaption>
+                </figure>
+                <figure class="can-card can-card--side">
+                  <img
+                    class="can-image can-image--side"
+                    src="fotky/FOCUS%20-%20ENERGY/Focus%20-%20Plech side.png"
+                    alt="Boční strana plechovky Focus"
+                  />
+                  <figcaption>Side</figcaption>
+                </figure>
+              </div>
+            </div>
+            <div class="floating-note note-top"><span class="note-inner">Grapefruit</span></div>
+            <div class="floating-note note-right">500 ml</div>
+          </div>
+        </section>
+
+        <section class="feature-grid" id="benefits">
+          <article class="feature-card">
+            <span class="feature-index">01</span>
+            <h2>Silný vizuál</h2>
+            <p>Černý podklad, stříbrný top a fialový detail fungují jako podpis celé značky.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-index">02</span>
+            <h2>Grapefruit profil</h2>
+            <p>Chuť, která je svěží, ostrá a drží se v linkách moderního energy drinku.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-index">03</span>
+            <h2>Detail na zádech</h2>
+            <p>Zadní strana obalu nese ingredience, vitamíny B3/B6/B12 i instagramovou identitu.</p>
+          </article>
+        </section>
+
+        <section class="formula-section" id="formula">
+          <div class="section-heading">
+            <p class="eyebrow">Formule</p>
+            <h2>Obsah navázaný na reálný potisk plechovky.</h2>
+          </div>
+          <div class="formula-layout">
+            <div class="formula-list">
+              <button class="formula-item is-active" type="button" data-panel="guarana">
+                Guarana
+              </button>
+              <button class="formula-item" type="button" data-panel="theanine">
+                L-theanin
+              </button>
+              <button class="formula-item" type="button" data-panel="vitamins">
+                Vitamíny B3/B6/B12
+              </button>
+            </div>
+            <div class="formula-panel">
+              <h3 data-panel-title>Rychlý nástup</h3>
+              <p data-panel-text>
+                Guarana dává drinku ostrý start a drží energii blízko tomu, co je napsané na zadní straně plechovky.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section class="taste-section" id="taste">
+          <div class="section-heading">
+            <p class="eyebrow">Chuť</p>
+            <h2>Profil chuti postavený kolem grapefruitového hitu.</h2>
+          </div>
+          <div class="taste-layout">
+            <article class="taste-panel taste-panel--hero">
+              <p class="taste-kicker">Grapefruit / clean finish</p>
+              <h3>Ostrá citrusová linka, která drží tempo.</h3>
+              <p>
+                První dojem je svěží a svižný, pak přijde lehce nahořklý grapefruit a na konci
+                čisté suché doznění bez těžké sladkosti.
+              </p>
+              <div class="taste-meter" aria-label="Chuťový profil" role="tablist">
+                <button class="taste-pill" type="button" data-taste="citrus" aria-pressed="false">Citrus</button>
+                <button class="taste-pill" type="button" data-taste="sweetness" aria-pressed="false">Sweetness</button>
+                <button class="taste-pill" type="button" data-taste="finish" aria-pressed="false">Finish</button>
+              </div>
+            </article>
+
+            <article class="taste-panel taste-panel--notes">
+              <div data-taste-note="citrus">
+                <span class="taste-label">Dominantní tón</span>
+                <strong>Grapefruit</strong>
+              </div>
+              <div data-taste-note="sweetness">
+                <span class="taste-label">Střed chuti</span>
+                <strong>Čistý, lehký</strong>
+              </div>
+              <div data-taste-note="finish">
+                <span class="taste-label">Dozvuk</span>
+                <strong>Suchý a ostrý</strong>
+              </div>
+            </article>
+
+            <article class="taste-panel taste-panel--feel">
+              <span class="taste-label">V ústech</span>
+              <p>
+                Nepůsobí hutně ani přeslazeně. Spíš připomíná krátký, přímý citrusový zásah s
+                čistým koncem.
+              </p>
+              <ul class="taste-points">
+                <li>rychlý nástup</li>
+                <li>svěží kyselost</li>
+                <li>lehce hořký finish</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <section class="cta-panel">
+          <div>
+            <p class="eyebrow">Launch mode</p>
+            <h2>Design i fotky už odpovídají plechovce.</h2>
+          </div>
+          <button class="primary-btn primary-btn--ghost" type="button" data-theme-toggle>
+            Přepnout intenzitu
+          </button>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

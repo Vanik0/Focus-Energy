@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: web-focus-energy
+    runtime: static
+    branch: main
+    staticPublishPath: .
+    buildCommand: echo "No build required"
