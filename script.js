@@ -1,6 +1,8 @@
 const counters = document.querySelectorAll("[data-counter]");
 const focusActionButton = document.querySelector("[data-focus-action]");
 const themeToggleButton = document.querySelector("[data-theme-toggle]");
+const navToggle = document.querySelector('.nav-toggle');
+const topbar = document.querySelector('.topbar');
 const formulaButtons = document.querySelectorAll("[data-panel]");
 const panelTitle = document.querySelector("[data-panel-title]");
 const panelText = document.querySelector("[data-panel-text]");
@@ -211,3 +213,20 @@ themeToggleButton?.addEventListener('click', () => {
   // navigate to gallery page
   window.location.href = 'photos.html';
 });
+
+// Mobile nav toggle
+if (navToggle && topbar) {
+  navToggle.addEventListener('click', () => {
+    const expanded = navToggle.getAttribute('aria-expanded') === 'true';
+    navToggle.setAttribute('aria-expanded', String(!expanded));
+    topbar.classList.toggle('nav-open');
+  });
+
+  // close nav when a link is clicked
+  topbar.querySelectorAll('.nav a').forEach(a => {
+    a.addEventListener('click', () => {
+      navToggle.setAttribute('aria-expanded', 'false');
+      topbar.classList.remove('nav-open');
+    });
+  });
+}
